@@ -120,3 +120,6 @@ const series = [
     ],
   ],
 ];
+
+// Permite conferir os dados no Node.js durante a publicação.
+if (typeof module !== "undefined") module.exports = series;

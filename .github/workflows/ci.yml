@@ -1,0 +1,17 @@
+name: Verificar catálogo
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validar scripts e arquivos dos episódios
+        run: |
+          node --check public/sora.js
+          node verificar.cjs
