@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sora • Animes</title>
+    <link rel="stylesheet" href="sora.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <a class="logo" href="#inicio" aria-label="Sora, início"
+          ><svg viewBox="0 0 42 40" aria-hidden="true">
+            <path fill="#6452ef" d="M1 5 19 13 39 3 29 26 15 36 16 21Z" />
+            <path fill="#aca4ff" d="m1 5 25 14 13-16-20 10Z" />
+            <path fill="#4433b6" d="M16 21 39 3 26 24 15 36Z" /></svg
+          >Sora</a
+        >
+        <nav>
+          <a href="#inicio">Início</a><a href="#catalogo">Animes</a
+          ><a href="#episodios">Episódios</a><a href="#lista">Minha lista</a>
+        </nav>
+        <form role="search">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 6 6" /></svg
+          ><input
+            type="search"
+            placeholder="Buscar anime..."
+            aria-label="Buscar anime"
+            maxlength="80"
+          />
+        </form>
+        <button id="theme" aria-label="Ativar tema escuro"></button>
+      </div>
+    </header>
+    <main></main>
+    <footer>
+      <b>Sora</b> · Histórias originais em vídeos ilustrados de 16 segundos, sem
+      áudio.
+    </footer>
+    <script src="catalogo.js"></script>
+    <script src="sora.js"></script>
+  </body>
+</html>
